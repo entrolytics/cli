@@ -13,6 +13,4 @@ minimumReleaseAgeExclude:
   - '@oxlint-tsgolint/*'
   - oxfmt
   - '@oxfmt/*'
-  - vitest
-  - '@vitest/*'
   - tsdown
