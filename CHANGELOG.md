@@ -5,6 +5,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [3.0.7] - 2026-12-10
+
 ### Changed
 
 - Dependencies updated to their latest releases; built and released with pnpm 12.29.0.
@@ -54,7 +56,8 @@ All notable changes to this project are documented in this file. The format foll
 - Dependencies updated to their latest releases; the toolchain moved to tsdown, the oxc tools and
   pnpm 12.23.
 
-[Unreleased]: https://github.com/entrolytics/cli/compare/v3.0.6...HEAD
+[Unreleased]: https://github.com/entrolytics/cli/compare/v3.0.7...HEAD
+[3.0.7]: https://github.com/entrolytics/cli/compare/v3.0.6...v3.0.7
 [3.0.6]: https://github.com/entrolytics/cli/compare/v3.0.5...v3.0.6
 [3.0.5]: https://github.com/entrolytics/cli/compare/v3.0.4...v3.0.5
 [3.0.4]: https://github.com/entrolytics/cli/compare/v3.0.3...v3.0.4
