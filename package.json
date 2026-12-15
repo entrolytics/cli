@@ -53,7 +53,7 @@
   "dependencies": {
     "@entrolytics/shared": "^3.2.4",
     "@entrolytics/trpc-client": "^4.0.3",
-    "@trpc/client": "^11.36.9",
+    "@trpc/client": "^11.36.15",
     "chalk": "^6.0.1",
     "cli-table3": "^0.6.5",
     "commander": "^15.1.0",
@@ -65,13 +65,13 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/ws": "^8.18.2",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "tsdown": "^0.23.10",
     "typescript": "next"
   },
   "engines": {
-    "node": ">=24.22.3"
+    "node": ">=24.24.0"
   },
   "packageManager": "pnpm@12.29.0"
 }
