@@ -40,7 +40,7 @@ export async function deploymentsCommand(
   if (!siteId) {
     console.log(chalk.yellow('No website specified.'));
     console.log(chalk.dim('Provide a website ID or set a default with:'));
-    console.log(chalk.dim('  entro-ng config set defaultSiteId <website-id>'));
+    console.log(chalk.dim('  entrolytics config set defaultSiteId <website-id>'));
     return;
   }
 
@@ -70,7 +70,7 @@ export async function deploymentsCommand(
 
   if (deployments.length === 0) {
     console.log(chalk.dim('No deployments recorded for this period.'));
-    console.log(chalk.dim('Track deployments with: entro-ng deployments track <deploy-id>'));
+    console.log(chalk.dim('Track deployments with: entrolytics deployments track <deploy-id>'));
     return;
   }
 

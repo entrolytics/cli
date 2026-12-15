@@ -31,7 +31,7 @@ export async function updateCommand(options: UpdateOptions = {}): Promise<void> 
 
   if (!currentWebsiteId && !options.websiteId) {
     spinner.fail(chalk.red('No Entrolytics configuration found'));
-    console.log(chalk.dim(`Run ${chalk.cyan('entro-ng init')} to set up Entrolytics.`));
+    console.log(chalk.dim(`Run ${chalk.cyan('entrolytics init')} to set up Entrolytics.`));
     process.exit(1);
   }
 
@@ -50,7 +50,7 @@ export async function updateCommand(options: UpdateOptions = {}): Promise<void> 
       spinner.fail(chalk.red('Website not found'));
       console.error(chalk.dim(websiteResult.error));
       console.log(
-        chalk.dim(`\nRun ${chalk.cyan('entro-ng sites list')} to see available websites.`),
+        chalk.dim(`\nRun ${chalk.cyan('entrolytics sites list')} to see available websites.`),
       );
       process.exit(1);
     }

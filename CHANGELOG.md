@@ -5,6 +5,20 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-12-15
+
+### Changed
+
+- **Breaking.** The command is `entrolytics`. `entro-ng`, the name used while Entrolytics was being
+  rewritten, is gone: replace it in scripts and CI (`entro-ng init` becomes `entrolytics init`).
+  `npx @entrolytics/cli` is unaffected.
+- Saved settings (default website, output format, API host) are kept under `entrolytics-cli`
+  instead of `entro-ng-cli`, so they start from the defaults once. The sign-in is kept.
+
+### Fixed
+
+- `--version` printed 0.1.0 whatever the installed version was. It prints the published version.
+
 ## [3.0.9] - 2026-12-15
 
 ### Changed

@@ -4,7 +4,7 @@ import type { Config } from './types.js';
 const DEFAULT_API_HOST = 'https://api.entrolytics.dev';
 
 const configStore = new Conf<Config>({
-  projectName: 'entro-ng-cli',
+  projectName: 'entrolytics-cli',
   defaults: {
     apiHost: DEFAULT_API_HOST,
     outputFormat: 'table',
@@ -19,7 +19,10 @@ export function getConfig(): Config {
   };
 }
 
-export function setConfig<K extends keyof Config>(key: K, value: Exclude<Config[K], undefined>): void {
+export function setConfig<K extends keyof Config>(
+  key: K,
+  value: Exclude<Config[K], undefined>,
+): void {
   configStore.set(key, value);
 }
 

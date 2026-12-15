@@ -74,7 +74,7 @@ export async function vitalsCommand(
   if (!siteId) {
     console.log(chalk.yellow('No website specified.'));
     console.log(chalk.dim('Provide a website ID or set a default with:'));
-    console.log(chalk.dim('  entro-ng config set defaultSiteId <website-id>'));
+    console.log(chalk.dim('  entrolytics config set defaultSiteId <website-id>'));
     return;
   }
 

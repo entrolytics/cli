@@ -157,7 +157,7 @@ export function clearAuth(): void {
 export function requireAuth(): AuthCredentials {
   const credentials = getAuthCredentials();
   if (!credentials || !isAuthenticated()) {
-    throw new Error('Not authenticated. Run `entro-ng login` first.');
+    throw new Error('Not authenticated. Run `entrolytics login` first.');
   }
   return credentials;
 }
@@ -183,6 +183,6 @@ export function isAuthError(error: string | undefined, status?: number): boolean
 export function displayAuthErrorHelp(): void {
   console.log(chalk.yellow('\n⚠️  Your session is invalid or expired.'));
   console.log(chalk.dim('Please logout and login again:\n'));
-  console.log(chalk.cyan('  entro-ng logout'));
-  console.log(chalk.cyan('  entro-ng login\n'));
+  console.log(chalk.cyan('  entrolytics logout'));
+  console.log(chalk.cyan('  entrolytics login\n'));
 }

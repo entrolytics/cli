@@ -25,7 +25,7 @@ export async function loginCommand(): Promise<void> {
     if (isValid) {
       spinner.succeed(chalk.green('Session is valid'));
       console.log(chalk.yellow(`Already logged in as ${credentials?.email}`));
-      console.log(chalk.dim('Run `entro-ng logout` first to switch accounts.'));
+      console.log(chalk.dim('Run `entrolytics logout` first to switch accounts.'));
       return;
     }
 
@@ -152,7 +152,7 @@ export async function logoutCommand(): Promise<void> {
 
 export async function whoamiCommand(): Promise<void> {
   if (!isAuthenticated()) {
-    console.log(chalk.yellow('Not logged in. Run `entro-ng login` to authenticate.'));
+    console.log(chalk.yellow('Not logged in. Run `entrolytics login` to authenticate.'));
     return;
   }
 

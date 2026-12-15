@@ -31,7 +31,7 @@ export async function verifyCommand(options: VerifyOptions = {}): Promise<void> 
   if (!websiteId) {
     spinner.fail(chalk.red('Website ID not found'));
     console.log(chalk.dim(`Expected environment variable: ${chalk.cyan(envVarNames.websiteId)}`));
-    console.log(chalk.dim(`Run ${chalk.cyan('entro-ng init')} to configure Entrolytics.`));
+    console.log(chalk.dim(`Run ${chalk.cyan('entrolytics init')} to configure Entrolytics.`));
     process.exit(1);
   }
 
@@ -44,7 +44,7 @@ export async function verifyCommand(options: VerifyOptions = {}): Promise<void> 
     spinner.fail(chalk.red('Website not found'));
     console.error(chalk.dim(websiteResult.error));
     console.log(chalk.dim(`\nWebsite ID: ${chalk.cyan(websiteId)}`));
-    console.log(chalk.dim(`Run ${chalk.cyan('entro-ng sites list')} to see your websites.`));
+    console.log(chalk.dim(`Run ${chalk.cyan('entrolytics sites list')} to see your websites.`));
     process.exit(1);
   }
 
@@ -107,7 +107,7 @@ export async function verifyCommand(options: VerifyOptions = {}): Promise<void> 
     console.log(chalk.dim('2. Visit your website in a browser'));
     console.log(chalk.dim('3. Check the browser console for any errors'));
     console.log(
-      chalk.dim(`4. Run ${chalk.cyan('entro-ng stats ' + websiteId)} to view analytics\n`),
+      chalk.dim(`4. Run ${chalk.cyan('entrolytics stats ' + websiteId)} to view analytics\n`),
     );
   } else {
     console.log(

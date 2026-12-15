@@ -439,7 +439,7 @@ export async function createLink(
 
     if (!resolvedOrgId) {
       return {
-        error: 'No active organization selected. Run `entro-ng switch <org>` first.',
+        error: 'No active organization selected. Run `entrolytics switch <org>` first.',
         status: 400,
       };
     }

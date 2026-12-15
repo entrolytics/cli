@@ -58,7 +58,7 @@ export async function tokensRevokeCommand(tokenId?: string): Promise<void> {
 
   if (!tokenId) {
     console.error(chalk.red('Please provide the token ID to revoke.'));
-    console.log(chalk.dim('Tip: run `entro-ng tokens list` to see active tokens.'));
+    console.log(chalk.dim('Tip: run `entrolytics tokens list` to see active tokens.'));
     process.exit(1);
   }
 
@@ -79,7 +79,7 @@ export async function tokensRevokeAllCommand(): Promise<void> {
   requireAuth();
 
   console.log(chalk.yellow('Warning: This will revoke ALL your CLI tokens.'));
-  console.log(chalk.dim('You will need to run `entro-ng login` again to authenticate.\n'));
+  console.log(chalk.dim('You will need to run `entrolytics login` again to authenticate.\n'));
 
   const spinner = ora('Revoking all tokens...').start();
 
@@ -93,5 +93,5 @@ export async function tokensRevokeAllCommand(): Promise<void> {
 
   spinner.succeed(chalk.green('All tokens revoked successfully'));
   console.log(chalk.yellow('\nAll sessions have been terminated.'));
-  console.log(chalk.dim('Run `entro-ng login` to authenticate again.'));
+  console.log(chalk.dim('Run `entrolytics login` to authenticate again.'));
 }

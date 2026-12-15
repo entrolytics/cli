@@ -15,7 +15,7 @@
 
 **Why use this CLI?**
 
-- One-command project setup with `entro-ng init`
+- One-command project setup with `entrolytics init`
 - Auto-detects Next.js, React, Vue, Svelte, and Astro
 - Verify tracking is working without leaving terminal
 - View real-time analytics and manage short links
@@ -28,7 +28,7 @@
 
 ### Setup & Management
 
-- `entro-ng init` - One-command setup
+- `entrolytics init` - One-command setup
 - Auto framework detection
 - Safe .env management
 - OAuth authentication
@@ -59,17 +59,17 @@
 <td align="center" width="25%">
 <img src="https://api.iconify.design/lucide:terminal.svg?color=%236366f1" width="48"><br>
 <strong>2. Initialize</strong><br>
-<code>entro-ng init</code>
+<code>entrolytics init</code>
 </td>
 <td align="center" width="25%">
 <img src="https://api.iconify.design/lucide:check-circle.svg?color=%236366f1" width="48"><br>
 <strong>3. Verify</strong><br>
-<code>entro-ng verify</code>
+<code>entrolytics verify</code>
 </td>
 <td align="center" width="25%">
 <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%236366f1" width="48"><br>
 <strong>4. View Stats</strong><br>
-<code>entro-ng stats</code>
+<code>entrolytics stats</code>
 </td>
 </tr>
 </table>
@@ -89,24 +89,24 @@ pnpm add -g @entrolytics/cli
 # Initialize Entrolytics in your project (recommended)
 
 cd your-project
-entro-ng init
+entrolytics init
 
 # Verify tracking is working
 
-entro-ng verify
+entrolytics verify
 
 # View analytics
 
-entro-ng stats <website-id>
+entrolytics stats <website-id>
 ```
 
 ## Features
 
-- 🚀 **One-command setup** - `entro-ng init` configures everything automatically
+- 🚀 **One-command setup** - `entrolytics init` configures everything automatically
 - 🔍 **Auto framework detection** - Detects Next.js, React, Vue, Svelte, Astro
 - ⚙️ **Safe environment management** - Preserves existing .env variables and comments
 - ✅ **Verification tools** - Test tracking without leaving terminal
-- 🔄 **Configuration updates** - Easy credential refresh with `entro-ng update`
+- 🔄 **Configuration updates** - Easy credential refresh with `entrolytics update`
 - 🔐 **OAuth authentication** - Secure token storage
 - 📊 **Real-time analytics** - View stats directly in terminal
 - 🔗 **Link management** - Create and track short links
@@ -120,108 +120,108 @@ entro-ng stats <website-id>
 
 # Initialize Entrolytics in your project
 
-entro-ng init                          # Auto-detect everything
+entrolytics init                          # Auto-detect everything
 
-entro-ng init --framework nextjs       # Specify framework
+entrolytics init --framework nextjs       # Specify framework
 
-entro-ng init --domain example.com     # Set domain
+entrolytics init --domain example.com     # Set domain
 
-entro-ng init --website-id abc-123     # Use existing website
+entrolytics init --website-id abc-123     # Use existing website
 
-entro-ng init --skip-install           # Don't install package
+entrolytics init --skip-install           # Don't install package
 
 # Verify tracking is working
 
-entro-ng verify                        # Check current project
+entrolytics verify                        # Check current project
 
-entro-ng verify --website-id abc-123   # Check specific website
+entrolytics verify --website-id abc-123   # Check specific website
 
 # Update configuration
 
-entro-ng update                        # Refresh current config
+entrolytics update                        # Refresh current config
 
-entro-ng update --website-id new-id    # Switch website
+entrolytics update --website-id new-id    # Switch website
 
-entro-ng update --host https://custom  # Change API host
+entrolytics update --host https://custom  # Change API host
 
 ```
 
 ### Authentication
 
 ```bash
-entro-ng login                # Authenticate with Entrolytics
+entrolytics login                # Authenticate with Entrolytics
 
-entro-ng logout               # Clear local credentials
+entrolytics logout               # Clear local credentials
 
-entro-ng whoami               # Display current user
+entrolytics whoami               # Display current user
 
-entro-ng switch <org>         # Switch active organization
+entrolytics switch <org>         # Switch active organization
 
 ```
 
 ### Website Management
 
 ```bash
-entro-ng sites list                  # List all websites
+entrolytics sites list                  # List all websites
 
-entro-ng sites add <domain>          # Add new website
+entrolytics sites add <domain>          # Add new website
 
-entro-ng sites remove <website-id>   # Remove website
+entrolytics sites remove <website-id>   # Remove website
 
-entro-ng sites verify <website-id>   # Verify tracking installation
+entrolytics sites verify <website-id>   # Verify tracking installation
 
-entro-ng sites info <website-id>     # Show website details
+entrolytics sites info <website-id>     # Show website details
 
 ```
 
 ### Analytics
 
 ```bash
-entro-ng stats [website-id]                 # Today's overview
+entrolytics stats [website-id]                 # Today's overview
 
-entro-ng stats --period 7d                  # Last 7 days
+entrolytics stats --period 7d                  # Last 7 days
 
-entro-ng stats --period 30d                 # Last 30 days
+entrolytics stats --period 30d                 # Last 30 days
 
-entro-ng realtime [website-id]              # Live visitor count
+entrolytics realtime [website-id]              # Live visitor count
 
-entro-ng top pages [website-id]             # Top pages by views
+entrolytics top pages [website-id]             # Top pages by views
 
-entro-ng top referrers [website-id]         # Top referral sources
+entrolytics top referrers [website-id]         # Top referral sources
 
-entro-ng top countries [website-id]         # Geographic breakdown
+entrolytics top countries [website-id]         # Geographic breakdown
 
 ```
 
 ### Link Shortener
 
 ```bash
-entro-ng links list                    # List all short links
+entrolytics links list                    # List all short links
 
-entro-ng links create <url>            # Create short link
+entrolytics links create <url>            # Create short link
 
-entro-ng links create <url> --slug x   # Create with custom slug
+entrolytics links create <url> --slug x   # Create with custom slug
 
-entro-ng links stats <link-id>         # Link click analytics
+entrolytics links stats <link-id>         # Link click analytics
 
-entro-ng links delete <link-id>        # Delete link
+entrolytics links delete <link-id>        # Delete link
 
 ```
 
 ### Integration Helpers
 
 ```bash
-entro-ng snippet --framework next      # Get Next.js snippet
+entrolytics snippet --framework next      # Get Next.js snippet
 
-entro-ng snippet --framework react     # Get React snippet
+entrolytics snippet --framework react     # Get React snippet
 
-entro-ng snippet --framework astro     # Get Astro snippet
+entrolytics snippet --framework astro     # Get Astro snippet
 
-entro-ng snippet --framework vue       # Get Vue snippet
+entrolytics snippet --framework vue       # Get Vue snippet
 
-entro-ng snippet --framework html      # Get plain HTML snippet
+entrolytics snippet --framework html      # Get plain HTML snippet
 
-entro-ng test-event --site <id>        # Send test event
+entrolytics test-event --site <id>        # Send test event
 
 ```
 
@@ -268,15 +268,15 @@ cd existing-project
 
 # Initialize Entrolytics
 
-entro-ng init
+entrolytics init
 
 # If you already have a website ID
 
-entro-ng init --website-id abc-123-def --skip-install
+entrolytics init --website-id abc-123-def --skip-install
 
 # Verify it's working
 
-entro-ng verify
+entrolytics verify
 ```
 
 ### Team Collaboration
@@ -290,25 +290,25 @@ cd project
 
 # Credentials are already in .env.local, just login
 
-entro-ng login
+entrolytics login
 
 # Verify their setup works
 
-entro-ng verify
+entrolytics verify
 
 # View shared analytics
 
-entro-ng stats
+entrolytics stats
 ```
 
 ### Configuration
 
 ```bash
-entro-ng config list                   # List all config
+entrolytics config list                   # List all config
 
-entro-ng config get <key>              # Get config value
+entrolytics config get <key>              # Get config value
 
-entro-ng config set <key> <value>      # Set config option
+entrolytics config set <key> <value>      # Set config option
 
 ```
 

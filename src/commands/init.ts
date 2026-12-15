@@ -61,7 +61,7 @@ export async function initCommand(options: InitOptions = {}): Promise<void> {
   const envVarNames = getEnvVarNames(framework);
   if (hasEnvVars(cwd, [envVarNames.websiteId]) && !options.websiteId) {
     console.log(chalk.yellow('\n⚠️  Entrolytics is already configured in this project.'));
-    console.log(chalk.dim('Run `entro-ng update` to refresh your configuration.'));
+    console.log(chalk.dim('Run `entrolytics update` to refresh your configuration.'));
     process.exit(0);
   }
 
@@ -84,7 +84,7 @@ export async function initCommand(options: InitOptions = {}): Promise<void> {
       if (isAuthError(sitesResult.error, sitesResult.status)) {
         displayAuthErrorHelp();
         console.log(chalk.dim('Then run:'));
-        console.log(chalk.cyan('  entro-ng init\n'));
+        console.log(chalk.cyan('  entrolytics init\n'));
       }
 
       process.exit(1);
@@ -172,7 +172,7 @@ export async function initCommand(options: InitOptions = {}): Promise<void> {
   }
 
   console.log(chalk.dim('\nRun your development server and visit your site to start tracking.'));
-  console.log(chalk.dim(`Verify tracking with: ${chalk.cyan('entro-ng verify')}\n`));
+  console.log(chalk.dim(`Verify tracking with: ${chalk.cyan('entrolytics verify')}\n`));
 }
 
 /**
@@ -288,7 +288,7 @@ async function tokenBasedSetup(token: string, cwd: string, options: InitOptions)
 
     // Show next steps
     console.log(chalk.dim('Run your development server and visit your site to start tracking.'));
-    console.log(chalk.dim(`Verify tracking with: ${chalk.cyan('entro-ng verify')}\n`));
+    console.log(chalk.dim(`Verify tracking with: ${chalk.cyan('entrolytics verify')}\n`));
   } catch (error) {
     spinner.fail(chalk.red('Setup failed'));
     console.error(chalk.dim('\nError details:'));

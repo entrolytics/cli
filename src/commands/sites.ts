@@ -29,7 +29,7 @@ export async function sitesListCommand(): Promise<void> {
 
   if (websites.length === 0) {
     console.log(chalk.yellow('No websites found.'));
-    console.log(chalk.dim('Run `entro-ng sites add <domain>` to add one.'));
+    console.log(chalk.dim('Run `entrolytics sites add <domain>` to add one.'));
     return;
   }
 
@@ -78,9 +78,9 @@ export async function sitesAddCommand(domain: string): Promise<void> {
   console.log(chalk.dim(`Website ID: ${website.websiteId}`));
   console.log();
   console.log(chalk.bold('Next steps:'));
-  console.log(`  1. Run ${chalk.cyan('entro-ng snippet')} to get the tracking code`);
+  console.log(`  1. Run ${chalk.cyan('entrolytics snippet')} to get the tracking code`);
   console.log(`  2. Add it to your website's <head> tag`);
-  console.log(`  3. Run ${chalk.cyan(`entro-ng sites verify ${website.websiteId}`)} to confirm`);
+  console.log(`  3. Run ${chalk.cyan(`entrolytics sites verify ${website.websiteId}`)} to confirm`);
 }
 
 export async function sitesRemoveCommand(websiteId: string): Promise<void> {
@@ -136,7 +136,7 @@ export async function sitesVerifyCommand(websiteId: string): Promise<void> {
     } else {
       spinner.warn(chalk.yellow('Tracking script not detected'));
       console.log(chalk.dim("Make sure you've added the tracking snippet to your website."));
-      console.log(chalk.dim(`Run ${chalk.cyan('entro-ng snippet')} to get the code.`));
+      console.log(chalk.dim(`Run ${chalk.cyan('entrolytics snippet')} to get the code.`));
     }
   } catch {
     spinner.warn(chalk.yellow('Could not verify tracking'));

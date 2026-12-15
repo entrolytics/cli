@@ -96,10 +96,10 @@ export async function snippetCommand(options: SnippetOptions): Promise<void> {
   if (!siteId) {
     console.log(chalk.yellow('No default website configured.'));
     console.log(chalk.dim('Set a default website with:'));
-    console.log(chalk.dim('  entro-ng config set defaultSiteId <website-id>'));
+    console.log(chalk.dim('  entrolytics config set defaultSiteId <website-id>'));
     console.log();
     console.log(chalk.dim('Or get a generic snippet by running:'));
-    console.log(chalk.dim(`  ${chalk.cyan('entro-ng sites list')} to see your website IDs`));
+    console.log(chalk.dim(`  ${chalk.cyan('entrolytics sites list')} to see your website IDs`));
     return;
   }
 

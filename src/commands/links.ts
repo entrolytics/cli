@@ -24,7 +24,7 @@ export async function linksListCommand(): Promise<void> {
 
   if (links.length === 0) {
     console.log(chalk.yellow('No links found.'));
-    console.log(chalk.dim('Run `entro-ng links create <url>` to create one.'));
+    console.log(chalk.dim('Run `entrolytics links create <url>` to create one.'));
     return;
   }
 

@@ -40,7 +40,7 @@ import { description, version } from './version.js';
 const program = new Command();
 
 program
-  .name('entro-ng')
+  .name('entrolytics')
   .description(description)
   .version(version, '-v, --version', 'Display version number');
 
