@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [3.0.9] - 2026-12-15
+
+### Changed
+
+- `@entrolytics/trpc-client` now requires `^5.0.0`, which types the API with
+  `@entrolytics/api-types` 8.0.0. None of the procedures whose types changed are used by the CLI,
+  so its commands and programmatic API are unchanged.
+
 ## [3.0.8] - 2026-12-15
 
 ### Changed
