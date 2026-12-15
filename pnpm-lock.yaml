@@ -192,8 +192,8 @@ importers:
         specifier: ^3.2.4
         version: 3.2.4
       '@entrolytics/trpc-client':
-        specifier: ^4.0.3
-        version: 4.0.3(@types/ws@8.18.2)(fastify@6.0.0-alpha.6)(typescript@7.2.0-dev.20261214.1)
+        specifier: ^4.0.4
+        version: 4.0.4(@types/ws@8.18.2)(fastify@6.0.0-alpha.6)(typescript@7.2.0-dev.20261214.1)
       '@trpc/client':
         specifier: ^11.36.15
         version: 11.36.15(@trpc/server@11.36.15(@types/ws@8.18.2)(fastify@6.0.0-alpha.6)(typescript@7.2.0-dev.20261214.1))(typescript@7.2.0-dev.20261214.1)
@@ -256,8 +256,8 @@ packages:
   '@entrolytics/shared@3.2.4':
     resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
-  '@entrolytics/trpc-client@4.0.3':
-    resolution: {integrity: sha512-/SmlQ0gHQV93IijPmyIsfhiCjaxN02+JNmisnpKQU/y/EWcO/8SISBwOcL+XDNpPLV/mVqQyhYtCQ/goR3gWRg==}
+  '@entrolytics/trpc-client@4.0.4':
+    resolution: {integrity: sha512-QUaN8UcDMIrOXU2MQI4U29c65pPAY9Dvgp1Kjbx2Ca+ht3QQ6sNukR1OyzHpSYsiDvxKqetfuHUXoWFci4Hd7g==}
 
   '@fastify/ajv-compiler@4.0.9':
     resolution: {integrity: sha512-r7l+tGli5qCwRda9RUxpm97PweKFAQQtSNjqSPaArN6Jhz0iEm1K1Gd+e07WeccEqZtR3UpYS3sQ4kA4U0UBrQ==}
@@ -1302,7 +1302,7 @@ snapshots:
 
   '@entrolytics/shared@3.2.4': {}
 
-  '@entrolytics/trpc-client@4.0.3(@types/ws@8.18.2)(fastify@6.0.0-alpha.6)(typescript@7.2.0-dev.20261214.1)':
+  '@entrolytics/trpc-client@4.0.4(@types/ws@8.18.2)(fastify@6.0.0-alpha.6)(typescript@7.2.0-dev.20261214.1)':
     dependencies:
       '@entrolytics/api-types': 7.2.0(@types/ws@8.18.2)(typescript@7.2.0-dev.20261214.1)
       '@entrolytics/shared': 3.2.4
