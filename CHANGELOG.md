@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [3.0.8] - 2026-12-15
+
+### Changed
+
+- `@trpc/client` now requires `^11.36.15` and `@entrolytics/trpc-client` `^4.0.4`, the latest releases.
+- `engines.node` now declares Node.js 24.24.0 or newer (was 24.22.3).
+
 ## [3.0.7] - 2026-12-10
 
 ### Changed
